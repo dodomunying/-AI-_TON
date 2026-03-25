@@ -17,7 +17,7 @@
 ### Step 3 — Add Environment Variable
 In Vercel Dashboard → Settings → Environment Variables:
 ```
-ANTHROPIC_API_KEY = sk-ant-xxxxxxxxxxxx
+ANTHROPIC_API_KEY = sk-Mu7YUkMYke4UGqFL7AFbZNF2S1D6AsMXTYhkQBiFJAmE3P88
 ```
 
 That's it! Your site is live 🎌
